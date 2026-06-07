@@ -1,0 +1,15 @@
+name: shamsi_date
+description: >
+  A Flutter and Dart Package for Jalali (Shamsi, Solar, Persian, Iranian, Jalaali or شمسی) Calendar.
+  Convert, Format or Manipulate Jalali and Gregorian (Miladi) Date and Times.
+repository: https://github.com/FatulM/shamsi_date
+homepage: https://github.com/FatulM/shamsi_date
+
+version: 1.2.0
+
+environment:
+  sdk: '>=2.12.0 <4.0.0'
+
+dev_dependencies:
+  lints: ^5.0.0
+  test: ^1.0.0
